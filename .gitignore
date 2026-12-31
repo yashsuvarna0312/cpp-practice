@@ -1,0 +1,13 @@
+# Compiled C++ executables and object files
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
