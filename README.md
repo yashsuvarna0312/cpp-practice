@@ -1,8 +1,21 @@
 # C++ Practice Repository
 
-A collection of beginner-level C++ programs covering programming fundamentals, arrays, object-oriented programming, and small console-based projects.
+A collection of beginner-friendly C++ programs developed while learning and practising C++ programming. This repository covers programming fundamentals, arrays, functions, object-oriented programming and console-based mini projects.
 
-## Repository structure
+## Table of Contents
+
+- [About](#about)
+- [Repository Structure](#repository-structure)
+- [Topics Covered](#topics-covered)
+- [Projects](#projects)
+- [How to Compile and Run](#how-to-compile-and-run)
+- [Author](#author)
+
+## About
+
+This repository contains C++ programming exercises designed to strengthen problem-solving skills and understand core programming concepts through practical implementation.
+
+## Repository Structure
 
 ```text
 cpp-practice/
@@ -13,62 +26,81 @@ cpp-practice/
 │   ├── 04-grade-calculator.cpp
 │   ├── 05-largest-of-three.cpp
 │   └── 06-leap-year.cpp
+│
 ├── arrays/
 │   ├── 01-two-dimensional-array.cpp
 │   ├── 02-matrix-addition.cpp
 │   ├── 03-matrix-multiplication.cpp
 │   └── 04-user-input-array.cpp
+│
 ├── oops/
 │   ├── 01-encapsulation.cpp
 │   └── 02-functions-and-marksheet.cpp
+│
 └── mini-projects/
     ├── 01-password-protected-mcq.cpp
     └── 02-student-report-card.cpp
 ```
 
-## Topics covered
+## Topics Covered
 
-- Input and output
-- Conditional statements
-- Arithmetic and logical operators
-- Loops and basic problem solving
+- C++ fundamentals and syntax
+- Input and output operations
+- Conditional statements and operators
+- Loops and problem-solving
 - One-dimensional and two-dimensional arrays
-- Matrix operations
+- Matrix addition and multiplication
 - Functions
+- Object-Oriented Programming (OOP)
 - Classes and encapsulation
-- Console-based mini projects
+- Console-based programming projects
 
-## How to compile and run
+## Projects
 
-You need a C++ compiler such as `g++`.
+| Category | Programs |
+|---|---|
+| Basics | Age Calculator, Grade Calculator, Even or Odd, Leap Year |
+| Arrays | 2D Arrays, Matrix Addition, Matrix Multiplication |
+| OOP | Encapsulation, Functions and Marksheet |
+| Mini Projects | Password-Protected MCQ, Student Report Card |
 
-Compile a file:
+## How to Compile and Run
+
+### Requirements
+
+- A C++ compiler such as GCC or MinGW.
+- A code editor such as Visual Studio Code.
+
+### Compile a program
 
 ```bash
 g++ basics/03-even-or-odd.cpp -o even-odd
 ```
 
-Run on Windows:
+### Run the program
+
+**Windows:**
 
 ```bash
 even-odd.exe
 ```
 
-Run on Linux/macOS:
+**Linux / macOS:**
 
 ```bash
 ./even-odd
 ```
 
-Change the file path and output name to run another program.
-
-## Notes
-
-- These programs are learning exercises and are intended for practice.
-- Some programs may need improvements for input validation, portability, and edge cases.
-- Review and test each program before using it as a project demonstration.
+Replace the filename and executable name to compile and run other programs.
 
 ## Author
 
-Yash Suvarna  
-GitHub: https://github.com/yashsuvarna0312
+**Yash Suvarna**
+
+Electronics and Telecommunication Engineering Student
+
+GitHub: [@yashsuvarna0312](https://github.com/yashsuvarna0312)
+
+---
+
+*This repository is maintained for learning, practising and improving C++ programming skills.*
